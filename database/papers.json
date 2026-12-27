@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Machine Learning Methods for Medical Image Analysis",
+    "authors": [
+      "A. Example",
+      "B. Researcher"
+    ],
+    "published": "2024-01-10",
+    "abstract": "Machine learning methods support medical image analysis. This study compares classification methods and reports challenges in training data quality.",
+    "url": "https://example.org/paper1",
+    "source": "Demo"
+  },
+  {
+    "title": "Deep Learning in Clinical Decision Support",
+    "authors": [
+      "C. Student"
+    ],
+    "published": "2023-06-01",
+    "abstract": "Deep learning models are studied for clinical decision support. Evaluation, interpretability and data quality remain important research challenges.",
+    "url": "https://example.org/paper2",
+    "source": "Demo"
+  }
+]
